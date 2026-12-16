@@ -18,7 +18,7 @@ TVVersionTest >> testAlexandrieFreeType [
 ]
 
 { #category : 'tests' }
-TVVersionTest >> testCairoVersion [
+TVVersionTest >> testCairo [
 
 	self assert: CairoLibrary uniqueInstance versionString isNotNil
 ]
@@ -42,19 +42,19 @@ TVVersionTest >> testLibArchive [
 ]
 
 { #category : 'tests' }
-TVVersionTest >> testLibgitVersion [
+TVVersionTest >> testLibgit [
 
 	self assert: LGitLibrary uniqueInstance version isNotNil
 ]
 
 { #category : 'tests' }
-TVVersionTest >> testSDL2Version [
+TVVersionTest >> testSDL2 [
 
 	self assert: SDL2 version isNotNil
 ]
 
 { #category : 'tests' }
-TVVersionTest >> testSDL3Version [
+TVVersionTest >> testSDL3 [
 
 	self assert: SDL3Library uniqueInstance getVersion isNotNil
 ]
