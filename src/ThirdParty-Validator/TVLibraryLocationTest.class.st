@@ -15,6 +15,11 @@ TVLibraryLocationTest >> assertLibraryInVM: aLibraryClass [
 	vmDirectoryString := Smalltalk vm directory.
 	vmDirectory := vmDirectoryString asFileReference.
 	
+	libraryRef isRelative ifTrue: [ 
+		libraryRef := (OSPlatform current ffiLibraryFinder findLibrary: libraryName) asFileReference ].
+	
+	self assert: libraryRef isAbsolute.
+	
 	self assert: (vmDirectory containsReference: libraryRef) description: libraryName , ' is outside vm directory ', vmDirectoryString .
 ]
 
