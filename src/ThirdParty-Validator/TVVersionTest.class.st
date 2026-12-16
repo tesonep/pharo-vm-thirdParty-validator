@@ -36,6 +36,12 @@ TVVersionTest >> testHarfbuzz [
 ]
 
 { #category : 'tests' }
+TVVersionTest >> testLibArchive [
+
+	self assert: LibArchive uniqueInstance version_string isNotNil
+]
+
+{ #category : 'tests' }
 TVVersionTest >> testLibgitVersion [
 
 	self assert: LGitLibrary uniqueInstance version isNotNil
